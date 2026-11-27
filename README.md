@@ -57,35 +57,6 @@ I love exploring technology, developing software, and turning ideas into practic
 
 ---
 
-## 🚀 ━━ SELECTED PROJECT
-
-<div align="center">
-
-<a href="https://github.com/nusrat-jahan-labonno">
-<img src="https://img.shields.io/badge/PROJECT-01-8B5CF6?style=for-the-badge"/>
-</a>
-
-### 🍗 ChickChow
-**Online Food Ordering System**
-
-A web-based food ordering platform created as an academic project.
-
-| Features | Details |
-|:--|:--|
-| 🍽️ Restaurants | Multiple restaurant listings |
-| 🛒 Ordering | Food menu and shopping cart |
-| 👤 Authentication | User login and registration |
-| ⚙️ Admin | Management dashboard |
-| 🗄️ Database | MySQL relational database |
-
-**Built with**
-
-<img src="https://skillicons.dev/icons?i=html,css,php,mysql&theme=dark"/>
-
-</div>
-
----
-
 ## 🌌 ━━ CURRENTLY EXPLORING
 
 <div align="center">
