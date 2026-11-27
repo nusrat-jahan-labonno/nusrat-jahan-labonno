@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090A1A,35:24105A,70:4338CA,100:06B6D4&text=NUSRAT%20JAHAN%20LABONNO&fontSize=37&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=COMPUTER%20ENGINEERING%20%7C%20SOFTWARE%20%7C%20CYBER%20SECURITY&descSize=12&descAlignY=58&descColor=DBEAFE"/>
@@ -43,17 +42,61 @@ I love exploring technology, developing software, and turning ideas into practic
 
 ### `01` — Programming
 
-<img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="55"/>
+<img src="https://skillicons.dev/icons?i=cpp,php&theme=dark" height="55"/>
 
 ### `02` — Web Technologies
 
 <img src="https://skillicons.dev/icons?i=html,css,php&theme=dark" height="55"/>
 
-### `03` — Database & Development Tools
+### `03` — Database, Hosting & Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" height="55"/>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,vercel&theme=dark" height="55"/>
 
 </div>
+
+---
+
+## 🚀 ━━ FEATURED PROJECT
+
+<div align="center">
+
+<a href="https://github.com/nusrat-jahan-labonno/ChickChow">
+<img width="62%" src="https://github-readme-stats.vercel.app/api/pin/?username=nusrat-jahan-labonno&repo=ChickChow&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=CBD5E1"/>
+</a>
+
+<br/><br/>
+
+### 🍗 ChickChow — Online Food Ordering System
+
+*A full-stack food ordering website with a customer side and a complete admin panel.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/PHP-8-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-PDO-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-Responsive-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-Live-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://chickchow-food.vercel.app">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Site-8B5CF6?style=for-the-badge"/>
+</a>
+<a href="https://github.com/nusrat-jahan-labonno/ChickChow">
+<img src="https://img.shields.io/badge/📂%20Source%20Code-GitHub-06B6D4?style=for-the-badge"/>
+</a>
+
+</div>
+
+<br/>
+
+| | Highlights |
+|---|---|
+| 🛒 **Customer** | Browse restaurants, AJAX cart, coupons, delivery charge by area, live order tracking, reviews |
+| 🛠️ **Admin** | Dashboard, food / restaurant / coupon / user management, order status, change password |
+| 🔒 **Security** | Hashed passwords, PDO prepared statements, CSRF protection, separate user & admin sessions |
+| 📱 **Design** | Fully responsive on laptop, tablet and phone |
+| ☁️ **Deployment** | Vercel (PHP runtime) + TiDB Cloud (MySQL) |
 
 ---
 
@@ -65,6 +108,7 @@ I love exploring technology, developing software, and turning ideas into practic
 <img src="https://img.shields.io/badge/Web-Development-06B6D4?style=flat-square"/>
 <img src="https://img.shields.io/badge/Cyber-Security-EC4899?style=flat-square"/>
 <img src="https://img.shields.io/badge/Git-Version%20Control-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cloud-Deployment-F57C00?style=flat-square"/>
 
 </div>
 
